@@ -1,0 +1,3 @@
+Q1: It has the needs line so package waits until all test jobs pass. If one test job fails, package is skipped and no image is built.
+Q2: Continuous Delivery keeps each passing change ready and a person approves the release, Continuous Deployment releases each passing change automatically.
+Q3: You install and maintain Jenkins on your own server, whereas GitHub runs GitHub Actions. A company would choose Jenkins to keep its code inside the company network.
